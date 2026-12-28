@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Unsupported / partial capabilities never grant",
+    "result": "PASS"
+  },
+  {
+    "name": "Action success and false eligibility do not grant",
+    "result": "PASS"
+  },
+  {
+    "name": "Both missions are independently once-only across reload and repeated callbacks",
+    "result": "PASS"
+  },
+  {
+    "name": "Concurrent asynchronous checks collapse to one request",
+    "result": "PASS"
+  },
+  {
+    "name": "Storage failure is retryable and never grants partial inventory",
+    "result": "PASS"
+  },
+  {
+    "name": "API fail, throw, timeout and late callbacks cannot grant",
+    "result": "PASS"
+  },
+  {
+    "name": "Startup, warm return and listener cleanup",
+    "result": "PASS"
+  }
+]

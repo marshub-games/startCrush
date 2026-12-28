@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Original Android entry crashes before adapter when GameGlobal is missing",
+    "result": "PASS"
+  },
+  {
+    "name": "Actual Cocos adapter boots with {\"namespace\":\"tt\"}",
+    "result": "PASS"
+  },
+  {
+    "name": "Actual Cocos adapter boots with {\"namespace\":\"TTMinis\"}",
+    "result": "PASS"
+  },
+  {
+    "name": "Actual Cocos adapter boots with {\"namespace\":\"wx\"}",
+    "result": "PASS"
+  },
+  {
+    "name": "Actual Cocos adapter boots with {\"namespace\":\"tt\",\"stalledRAF\":true}",
+    "result": "PASS"
+  },
+  {
+    "name": "Actual Cocos adapter boots with {\"namespace\":\"tt\",\"platform\":\"ios\"}",
+    "result": "PASS"
+  },
+  {
+    "name": "Entry exceptions are reported with the failing startup stage",
+    "result": "PASS"
+  }
+]

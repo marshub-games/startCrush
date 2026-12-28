@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Game remains playable when audio is failed",
+    "result": "PASS"
+  },
+  {
+    "name": "Game remains playable when audio is never-completes",
+    "result": "PASS"
+  }
+]

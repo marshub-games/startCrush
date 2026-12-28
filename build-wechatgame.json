@@ -1,0 +1,20 @@
+{
+  "name": "ColorCrush",
+  "platform": "wechatgame",
+  "buildPath": "project://build",
+  "outputName": "wechatgame",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/ColorCrush.scene",
+      "uuid": "b0c357c3-bfbb-46ac-a93d-37cf6745d381"
+    }
+  ],
+  "startScene": "b0c357c3-bfbb-46ac-a93d-37cf6745d381",
+  "debug": false,
+  "packages": {
+    "wechatgame": {
+      "orientation": "portrait",
+      "appid": "touristappid"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ColorCrush",
+  "platform": "bytedance-mini-game",
+  "buildPath": "project://build",
+  "outputName": "tiktok",
+  "scenes": [
+    {
+      "url": "db://assets/scenes/ColorCrush.scene",
+      "uuid": "b0c357c3-bfbb-46ac-a93d-37cf6745d381"
+    }
+  ],
+  "startScene": "b0c357c3-bfbb-46ac-a93d-37cf6745d381",
+  "debug": false,
+  "sourceMaps": false,
+  "useSplashScreen": false,
+  "engineModulesConfigKey": "tiktokCompatibility",
+  "packages": {
+    "bytedance-mini-game": {
+      "orientation": "portrait",
+      "appid": "7716721615031961606"
+    }
+  }
+}

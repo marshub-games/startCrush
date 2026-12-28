@@ -1,0 +1,130 @@
+[
+  {
+    "passed": true,
+    "msg": "Check game.json config successfully.",
+    "type": "config",
+    "level": "info",
+    "file": "game.json",
+    "name": "project",
+    "dimension": "project",
+    "required": true
+  },
+  {
+    "passed": true,
+    "msg": "Project size check passed: 4.62MB.",
+    "name": "project",
+    "type": "size",
+    "level": "info",
+    "size": 4847502,
+    "dimension": "project",
+    "required": true
+  },
+  {
+    "passed": true,
+    "msg": "Main package entry check passed: game.js exists in the main package.",
+    "type": "config",
+    "level": "info",
+    "file": "game.js",
+    "name": "main",
+    "dimension": "main_package",
+    "required": true
+  },
+  {
+    "passed": true,
+    "msg": "Main package size check passed: 1.83MB.",
+    "size": 1923507,
+    "type": "size",
+    "level": "info",
+    "name": "main",
+    "dimension": "main_package",
+    "required": true
+  },
+  {
+    "passed": true,
+    "msg": "Subpackage<resources> config check passed.",
+    "type": "config",
+    "level": "error",
+    "file": "game.json",
+    "name": "subpackage",
+    "dimension": "subpackage",
+    "required": true
+  },
+  {
+    "passed": true,
+    "msg": "Subpackage<resources> config check passed.",
+    "type": "config",
+    "level": "error",
+    "file": "game.json",
+    "name": "subpackage",
+    "dimension": "subpackage",
+    "required": true
+  },
+  {
+    "name": "login",
+    "msg": "login not integrated. Please resolve this before submission to avoid review rejection.",
+    "passed": false,
+    "files": [],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  },
+  {
+    "name": "createRewardedVideoAd",
+    "msg": "createRewardedVideoAd not integrated. Please resolve this before submission to avoid review rejection.",
+    "passed": false,
+    "files": [],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  },
+  {
+    "name": "addShortcut",
+    "msg": "addShortcut integrated.",
+    "passed": true,
+    "files": [
+      "E:\\GAME-cocos\\startCrush\\build\\tiktok\\assets\\main\\index.js"
+    ],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  },
+  {
+    "name": "getShortcutMissionReward",
+    "msg": "getShortcutMissionReward integrated.",
+    "passed": true,
+    "files": [
+      "E:\\GAME-cocos\\startCrush\\build\\tiktok\\assets\\main\\index.js"
+    ],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  },
+  {
+    "name": "startEntranceMission",
+    "msg": "startEntranceMission integrated.",
+    "passed": true,
+    "files": [
+      "E:\\GAME-cocos\\startCrush\\build\\tiktok\\assets\\main\\index.js"
+    ],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  },
+  {
+    "name": "getEntranceMissionReward",
+    "msg": "getEntranceMissionReward integrated.",
+    "passed": true,
+    "files": [
+      "E:\\GAME-cocos\\startCrush\\build\\tiktok\\assets\\main\\index.js"
+    ],
+    "type": "api",
+    "level": "warning",
+    "required": false,
+    "dimension": "project"
+  }
+]

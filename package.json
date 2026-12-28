@@ -1,0 +1,11 @@
+{
+  "name": "startCrush",
+  "uuid": "659e9030-9a89-43b4-ab78-b3b378e22884",
+  "scripts": {
+    "tiktok:check": "node scripts/check-tiktok.cjs",
+    "tiktok:upload": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/upload-tiktok.ps1"
+  },
+  "creator": {
+    "version": "3.8.8"
+  }
+}

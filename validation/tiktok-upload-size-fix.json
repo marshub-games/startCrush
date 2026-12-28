@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "status": "rejected_by_platform",
+  "gameId": "7716721615031961606",
+  "clientKey": "mgb6ry6r2ru7hnw0",
+  "assetId": null,
+  "packageDirectory": "build/tiktok",
+  "localZip": "build/start-crush-size-fix.zip",
+  "cliCompressedSizeMiBApprox": 3.21,
+  "cliVersion": "0.4.5",
+  "cliExitCode": 1,
+  "sizeCheck": "validation/tiktok-size-check.json",
+  "sourceMainBytes": 1896305,
+  "compiledMainBytes": 2876943,
+  "mainLimitBytes": 4194304,
+  "platformResponse": {"data": null, "error": {"message": "RESTRICTION_UNAVAILABLE"}},
+  "reviewSubmitted": false,
+  "published": false
+}

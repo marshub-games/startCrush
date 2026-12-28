@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "status": "rejected_by_platform",
+  "gameId": "7716721615031961606",
+  "gameName": "start crush",
+  "clientKey": "mgb6ry6r2ru7hnw0",
+  "assetId": null,
+  "codeVersionUrl": "https://developers.tiktok.com/portal/game/7716721615031961606/code-version",
+  "packageDirectory": "build/tiktok",
+  "localZip": "build/start-crush-android-fix.zip",
+  "cliCompressedSizeMiBApprox": 3.23,
+  "note": "Older Android startup compatibility; optional audio; smaller WebGL1 package",
+  "cliVersion": "0.4.5",
+  "cliExitCode": 1,
+  "gameInfoReadSucceeded": true,
+  "zipSucceeded": true,
+  "platformResponse": {
+    "data": null,
+    "error": {
+      "message": "RESTRICTION_UNAVAILABLE"
+    }
+  },
+  "finalNativeCompile": {
+    "version": "0.4.8",
+    "status": "passed",
+    "log": "temp/tiktok-android-final-compile/pack.log"
+  },
+  "reviewSubmitted": false,
+  "published": false,
+  "physicalOldAndroidVerified": false,
+  "localZipBytes": 3369079,
+  "localZipSha256": "ba07f499ad9c153280dc999f779b2271b540cac2dd69b49216ce0cb3e5cc5b98",
+  "retries": [
+    {
+      "time": "2026-12-08T14:56:17.372125+08:00",
+      "cliExitCode": 1,
+      "compressedSizeMiBApprox": 3.23,
+      "platformResponse": {
+        "data": null,
+        "error": {
+          "message": "RESTRICTION_UNAVAILABLE"
+        }
+      }
+    },
+    {
+      "time": "2026-12-08T14:58:55.552272+08:00",
+      "clientKey": "mgb6ry6r2ru7hnw0",
+      "cliExitCode": 1,
+      "compressedSizeMiBApprox": 3.23,
+      "platformResponse": {
+        "data": null,
+        "error": {
+          "message": "RESTRICTION_UNAVAILABLE"
+        }
+      }
+    }
+  ]
+}

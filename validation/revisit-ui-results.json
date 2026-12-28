@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Home cards, release/cancel behavior, modal blocks PLAY, actions alone give no reward",
+    "result": "PASS"
+  },
+  {
+    "name": "Warm returns grant each mission once and update live game tool counts",
+    "result": "PASS"
+  },
+  {
+    "name": "Reward tools are usable, persist across restart/reload and never refill after claiming",
+    "result": "PASS"
+  },
+  {
+    "name": "Responsive reward layouts and no browser errors",
+    "result": "PASS"
+  }
+]

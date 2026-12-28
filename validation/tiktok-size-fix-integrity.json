@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "nativeAssetsUnchanged": 25,
+  "resourcePreloadConfigured": true,
+  "unusedWasmRemoved": true,
+  "zip": "build\\start-crush-size-fix.zip",
+  "zipBytes": 3352861,
+  "zipSha256": "090624dd169c7791dc3b8475ce88964d71b06c788b7c054716cf818370f96ace"
+}

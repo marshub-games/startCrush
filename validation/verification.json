@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Menu Play click / 100-tile board",
+    "result": "PASS"
+  },
+  {
+    "name": "Connected group score, elimination and gravity",
+    "result": "PASS",
+    "detail": {
+      "group": 4,
+      "score": 80
+    }
+  },
+  {
+    "name": "Wildcard removes one tile without score",
+    "result": "PASS"
+  },
+  {
+    "name": "Shuffle preserves tiles and consumes one use",
+    "result": "PASS"
+  },
+  {
+    "name": "Next level resets board/score, increases target, retains tool-use rule",
+    "result": "PASS"
+  },
+  {
+    "name": "No-move game over and tap restart",
+    "result": "PASS"
+  },
+  {
+    "name": "Empty-column left shift and sparse-column gravity",
+    "result": "PASS"
+  },
+  {
+    "name": "Portrait fit and native touch at 390x844",
+    "result": "PASS",
+    "detail": {
+      "x": 0,
+      "y": 97,
+      "w": 390,
+      "h": 650
+    }
+  },
+  {
+    "name": "Portrait fit and native touch at 360x640",
+    "result": "PASS",
+    "detail": {
+      "x": 0,
+      "y": 20,
+      "w": 360,
+      "h": 600
+    }
+  },
+  {
+    "name": "Portrait fit and native touch at 800x480",
+    "result": "PASS",
+    "detail": {
+      "x": 256,
+      "y": 0,
+      "w": 288,
+      "h": 480
+    }
+  },
+  {
+    "name": "No browser runtime errors",
+    "result": "PASS"
+  },
+  {
+    "name": "Original PNG files are byte-identical",
+    "result": "PASS"
+  }
+]

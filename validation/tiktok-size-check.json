@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-08T07:24:50.761Z",
+  "status": "passed",
+  "source": {
+    "gameId": "7716721615031961606",
+    "directory": "E:\\GAME-cocos\\startCrush\\build\\tiktok",
+    "platform": "bytedance-mini-game",
+    "mainBytes": 1896305,
+    "resourceSubpackageBytes": 2923995,
+    "totalBytes": 4820300,
+    "files": 91
+  },
+  "mainLimitBytes": 4194304,
+  "totalLimitBytes": 31457280,
+  "compiledPackages": [
+    {
+      "name": "__GAME__",
+      "independent": false,
+      "bytes": 2876943
+    },
+    {
+      "name": "resources",
+      "independent": false,
+      "bytes": 2924798
+    }
+  ],
+  "compiledTotalBytes": 5801741,
+  "compileOutput": "temp/tiktok-check-1796714690761"
+}
